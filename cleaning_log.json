@@ -1,0 +1,12 @@
+{
+  "invalid": 1,
+  "duplicates": 1,
+  "conflicting_images_removed": 0,
+  "unsupported": 0,
+  "cleaned": 160,
+  "grouped_split": false,
+  "train": 112,
+  "validation": 24,
+  "test": 24,
+  "synthetic_demo": true
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/real/
+outputs/real/*.pt
+outputs/real/test_predictions.csv
+outputs/real/*.mp4

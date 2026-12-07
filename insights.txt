@@ -1,0 +1,5 @@
+Data: synthetic colored shapes; software test only
+Test F1: 1.000; fire recall: 1.000; ROC-AUC: 1.000.
+False negatives: 0; false positives: 0.
+Validation-selected threshold: 0.475.
+No operational safety claim; evaluate independent events, smoke, fog, sunsets, night and camera conditions.

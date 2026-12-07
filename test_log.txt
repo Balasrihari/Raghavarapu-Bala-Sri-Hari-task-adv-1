@@ -1,0 +1,11 @@
+test_augmentation (test_pipeline.TestPipeline.test_augmentation) ... ok
+test_curation (test_pipeline.TestPipeline.test_curation) ... ok
+test_forward (test_pipeline.TestPipeline.test_forward) ... ok
+test_metrics (test_pipeline.TestPipeline.test_metrics) ... ok
+test_preprocess (test_pipeline.TestPipeline.test_preprocess) ... ok
+test_split (test_pipeline.TestPipeline.test_split) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.206s
+
+OK
